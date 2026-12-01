@@ -1,11 +1,7 @@
 import { defineConfig } from "@caido-community/dev";
-import tailwindCaido from "@caido/tailwindcss";
+import tailwindcss from "@tailwindcss/vite";
 import vue from "@vitejs/plugin-vue";
-import tailwindcss from "tailwindcss";
-// @ts-expect-error
-import tailwindPrimeui from "tailwindcss-primeui";
 import path from "path";
-import prefixwrap from "postcss-prefixwrap";
 
 const id = "workflows-store";
 export default defineConfig({
@@ -33,7 +29,7 @@ export default defineConfig({
         id: "backend",
       },
       vite: {
-        plugins: [vue()],
+        plugins: [vue(), tailwindcss()],
         build: {
           rollupOptions: {
             external: [
@@ -59,25 +55,6 @@ export default defineConfig({
               replacement: path.resolve(__dirname, "packages/frontend/src"),
             },
           ],
-        },
-        css: {
-          postcss: {
-            plugins: [
-              prefixwrap(`#plugin--${id}`),
-
-              tailwindcss({
-                corePlugins: {
-                  preflight: false,
-                },
-                content: [
-                  "./packages/frontend/src/**/*.{vue,ts}",
-                  "./node_modules/@caido/primevue/dist/primevue.mjs",
-                ],
-                darkMode: ["selector", '[data-mode="dark"]'],
-                plugins: [tailwindPrimeui, tailwindCaido],
-              }),
-            ],
-          },
         },
       },
     },

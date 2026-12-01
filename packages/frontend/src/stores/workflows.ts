@@ -37,7 +37,7 @@ export const useWorkflowStore = defineStore("workflows", () => {
         workflows.value = workflowsResult.value;
         break;
       case "Error":
-        console.error("Error loading workflows:", workflowsResult.error);
+        sdk.log.error("Error loading workflows:", workflowsResult.error);
         sdk.window.showToast("Error loading workflows", {
           variant: "error",
         });
@@ -90,7 +90,7 @@ export const useWorkflowStore = defineStore("workflows", () => {
         message: result.error ? JSON.stringify(result.error) : "Unknown error",
       };
     } catch (error) {
-      console.error("Error installing workflow:", error);
+      sdk.log.error("Error installing workflow:", error);
       return {
         error: true,
         kind: "error",
