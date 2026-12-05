@@ -11,8 +11,8 @@
   "devDependencies": {
     "@caido/sdk-workflow": "0.53.1",
     "@types/qs": "6.14.0",
-    "ajv": "^8.17.1",
-    "terser": "^5.44.1",
-    "zod": "^4.1.13"
+    "ajv": "8.17.1",
+    "terser": "5.44.1",
+    "zod": "4.1.13"
   }
 }

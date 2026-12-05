@@ -40,7 +40,7 @@ onMounted(() => {
     if (result.kind === "Success") {
       isPluginOutdated.value = result.value;
     } else {
-      console.error("Error checking if plugin is outdated:", result.error);
+      sdk.log.error("Error checking if plugin is outdated:", result.error);
     }
   });
 });
@@ -49,15 +49,15 @@ onMounted(() => {
 <template>
   <div class="flex justify-between items-center p-6 gap-4">
     <div class="flex-1">
-      <h3 class="text-lg font-semibold">Workflows Store</h3>
-      <p class="text-sm text-surface-300 flex-1">
+      <h3 class="text-heading font-bold">Workflows Store</h3>
+      <p class="text-caption text-fg-subtle flex-1">
         Browse and install various workflows from our collection of pre-built
         workflows with a single click
       </p>
     </div>
     <div
       v-if="isPluginOutdated"
-      class="bg-yellow-100 text-yellow-800 px-4 py-2 rounded-md flex items-center"
+      class="bg-surface-warn text-fg-warn px-4 py-2 rounded flex items-center"
     >
       <i class="fas fa-exclamation-triangle mr-2"></i>
       <span>Workflows Store is outdated. Please update the plugin.</span>

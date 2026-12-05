@@ -57,11 +57,25 @@ jobs:
           VERSION=$(unzip -p ./plugin_package.zip manifest.json | jq -r .version)
           echo "version=${VERSION}" >> $GITHUB_OUTPUT
 
+      - name: Read changelog
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          awk -v heading="## [${VERSION}]" '
+            index($0, heading) == 1 { found = 1; next }
+            found && /^## \[/ { exit }
+            found { print }
+          ' CHANGELOG.md > release-notes.md
+          if ! grep -q '[^[:space:]]' release-notes.md; then
+            echo "CHANGELOG.md has no entry for ${VERSION}."
+            exit 1
+          fi
+
       - name: Create release
         uses: caido/action-release@v1
         with:
           tag: ${{ steps.meta.outputs.version }}
           commit: ${{ github.sha }}
-          body: 'Release ${{ steps.meta.outputs.version }}'
+          bodyFile: release-notes.md
           artifacts: 'dist/plugin_package.zip,dist/plugin_package.zip.sig'
           immutableCreate: true

@@ -11,9 +11,12 @@ alwaysApply: false
 
 ### General Theme
 
-- Dark Mode is default — all UI elements follow a dark, low-contrast background with light text for high readability.
-- For text / background colors, prefer to use `...-surface-...` f.e. `border-surface-700`.
-- Caido uses `bg-surface-800` as the main app background, `bg-surface-700` is the background used for `Card` component.
+- Styling uses the `@caido/tokens` design system. Every color token carries both the light and dark value, so never write `dark:` variants.
+- Use semantic utilities only: `bg-surface-page` / `bg-surface-raised` for backgrounds, `text-fg-default` / `text-fg-muted` for text, `border-line-default` / `border-line-subtle` for borders, `bg-fill-*` for painted controls, `text-fg-link` for links.
+- Status uses the intent families: `danger`, `warn`, `secondary`, `info`, `success` (e.g. `bg-surface-warn text-fg-warn`).
+- Text sizes are type steps: `text-caption`, `text-body`, `text-heading`, `text-title`. Weights are `font-regular`, `font-medium`, `font-bold`.
+- Never use ramp steps (`bg-surface-800`), stock colors (`text-gray-500`), preset scales (`text-sm`, `rounded-md`), arbitrary values, inline styles, or `<style>` blocks. The `design/*` lint rules enforce this.
+- Neutral buttons use `severity="contrast"`. `severity="secondary"` is Caido's gold accent.
 - Follow minimalistic color palette. AVOID using too much colors where possible.
 
 ### Layout & Components

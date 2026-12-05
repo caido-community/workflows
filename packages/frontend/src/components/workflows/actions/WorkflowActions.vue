@@ -6,7 +6,7 @@ import { computed } from "vue";
 import { useSDK } from "@/plugins/sdk";
 import { useWorkflowStore } from "@/stores/workflows";
 
-const props = defineProps<{
+const { workflow } = defineProps<{
   workflow: Workflow;
 }>();
 
@@ -14,7 +14,7 @@ const store = useWorkflowStore();
 const sdk = useSDK();
 
 const handleInstall = async () => {
-  const result = await store.installWorkflow(props.workflow.id);
+  const result = await store.installWorkflow(workflow.id);
   if (result.error !== undefined && result.error === true) {
     sdk.window.showToast(result.message, {
       variant: "error",
@@ -27,7 +27,7 @@ const handleInstall = async () => {
 };
 
 const isInstalled = computed(() => {
-  return store.isWorkflowInstalled(props.workflow.name);
+  return store.isWorkflowInstalled(workflow.name);
 });
 </script>
 

@@ -20,8 +20,8 @@ export const isOutdated = async (sdk: SDK): Promise<Result<boolean>> => {
 };
 
 export type API = DefineAPI<{
-  listWorkflows: ReturnType<typeof createListWorkflows>;
-  workflowDefinition: ReturnType<typeof createWorkflowDefinition>;
+  listWorkflows: () => Result<Workflow[]>;
+  workflowDefinition: (_: SDK, workflowID: string) => Result<unknown>;
   isOutdated: typeof isOutdated;
 }>;
 
