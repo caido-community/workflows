@@ -12,10 +12,10 @@ importers:
   .:
     devDependencies:
       '@caido-community/dev':
-        specifier: ^0.1.7
+        specifier: 0.1.7
         version: 0.1.7(@types/node@24.10.2)(lightningcss@1.32.0)(postcss@8.5.6)(terser@5.44.0)(typescript@5.5.4)(yaml@2.8.2)
       '@caido/eslint-config':
-        specifier: ^0.11.0
+        specifier: 0.11.0
         version: 0.11.0(@caido/tokens@0.1.0)(@typescript-eslint/parser@8.59.2(eslint@9.39.1(jiti@2.4.2))(typescript@5.5.4))(eslint@9.39.1(jiti@2.4.2))(prettier@3.7.4)(typescript@5.5.4)
       '@caido/tokens':
         specifier: 0.1.0
@@ -27,10 +27,10 @@ importers:
         specifier: 5.2.1
         version: 5.2.1(vite@6.0.7(@types/node@24.10.2)(jiti@2.4.2)(lightningcss@1.32.0)(terser@5.44.0)(yaml@2.8.2))(vue@3.5.25(typescript@5.5.4))
       eslint:
-        specifier: ^9.36.0
+        specifier: 9.39.1
         version: 9.39.1(jiti@2.4.2)
       knip:
-        specifier: ^5.72.0
+        specifier: 5.72.0
         version: 5.72.0(@types/node@24.10.2)(typescript@5.5.4)
       tailwindcss:
         specifier: 4.3.3
@@ -64,7 +64,7 @@ importers:
         specifier: 0.1.0
         version: 0.1.0
       pinia:
-        specifier: ^3.0.4
+        specifier: 3.0.4
         version: 3.0.4(typescript@5.5.4)(vue@3.5.25(typescript@5.5.4))
       primevue:
         specifier: 4.1.0
@@ -110,13 +110,13 @@ importers:
         specifier: 6.14.0
         version: 6.14.0
       ajv:
-        specifier: ^8.17.1
+        specifier: 8.17.1
         version: 8.17.1
       terser:
-        specifier: ^5.44.1
+        specifier: 5.44.1
         version: 5.44.1
       zod:
-        specifier: ^4.1.13
+        specifier: 4.1.13
         version: 4.1.13
 
 packages:
@@ -359,12 +359,6 @@ packages:
     peerDependencies:
       eslint: ^6.0.0 || ^7.0.0 || >=8.0.0
 
-  '@eslint-community/eslint-utils@4.9.0':
-    resolution: {integrity: sha512-ayVFHdtZ+hsq1t2Dy24wCmGXGe4q9Gu3smhLYALJrr473ZH27MsnSL+LKUlimp4BWJqMDMLmPpx/Q9R3OAlL4g==}
-    engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
-    peerDependencies:
-      eslint: ^6.0.0 || ^7.0.0 || >=8.0.0
-
   '@eslint-community/regexpp@4.12.2':
     resolution: {integrity: sha512-EriSTlt5OC9/7SXkRSCAhfSxxoSUgBm33OH+IkwbdpgoqsSsUg7y3uh+IICI/Qg4BBWr3U2i39RpmycbxMq4ew==}
     engines: {node: ^12.0.0 || ^14.0.0 || >=16.0.0}
@@ -553,14 +547,6 @@ packages:
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [x64]
     os: [win32]
-
-  '@isaacs/balanced-match@4.0.1':
-    resolution: {integrity: sha512-yzMTt9lEb8Gv7zRioUilSglI0c0smZ9k5D65677DLWLtWJaXIS3CqcGyUFByYKlnUj6TkjLVs54fBl6+TiGQDQ==}
-    engines: {node: 20 || >=22}
-
-  '@isaacs/brace-expansion@5.0.0':
-    resolution: {integrity: sha512-ZT55BDLV0yv0RBm2czMiZ+SqCGO7AvmOM3G/w2xhVPH+te0aKgFjmBvGlL1dH+ql2tgGO3MVrbb3jCKyvpgnxA==}
-    engines: {node: 20 || >=22}
 
   '@isaacs/cliui@8.0.2':
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
@@ -1978,10 +1964,6 @@ packages:
     resolution: {integrity: sha512-rg9zJN+G4n2nfJl5MW3BMygZX56zKPNVEYYqq7adpmMh4Jn2QNEwhvQlFy6jPVdcod7txZtKHWnyZiA3a0zP7A==}
     hasBin: true
 
-  jiti@2.6.1:
-    resolution: {integrity: sha512-ekilCSN1jwRvIbgeg/57YFh8qQDNbwDb9xT/qu2DAHbFFZUicIl4ygVaAvzveMhMVr3LnpSKTNnwt8PoOfmKhQ==}
-    hasBin: true
-
   jiti@2.7.0:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
@@ -2292,10 +2274,6 @@ packages:
   mime-types@3.0.2:
     resolution: {integrity: sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A==}
     engines: {node: '>=18'}
-
-  minimatch@10.1.1:
-    resolution: {integrity: sha512-enIvLvRAFZYXJzkCYG5RKmPfrFArdLv+R+lbQ53BmIMLIry74bjKzX6iHAm8WYamJkhSSEabrWN5D97XnKObjQ==}
-    engines: {node: 20 || >=22}
 
   minimatch@10.2.6:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
@@ -3343,11 +3321,6 @@ snapshots:
       eslint: 9.39.1(jiti@2.4.2)
       eslint-visitor-keys: 3.4.3
 
-  '@eslint-community/eslint-utils@4.9.0(eslint@9.39.1(jiti@2.4.2))':
-    dependencies:
-      eslint: 9.39.1(jiti@2.4.2)
-      eslint-visitor-keys: 3.4.3
-
   '@eslint-community/regexpp@4.12.2': {}
 
   '@eslint/config-array@0.21.1':
@@ -3497,12 +3470,6 @@ snapshots:
 
   '@img/sharp-win32-x64@0.34.5':
     optional: true
-
-  '@isaacs/balanced-match@4.0.1': {}
-
-  '@isaacs/brace-expansion@5.0.0':
-    dependencies:
-      '@isaacs/balanced-match': 4.0.1
 
   '@isaacs/cliui@8.0.2':
     dependencies:
@@ -4487,7 +4454,7 @@ snapshots:
 
   eslint-plugin-es-x@7.8.0(eslint@9.39.1(jiti@2.4.2)):
     dependencies:
-      '@eslint-community/eslint-utils': 4.9.0(eslint@9.39.1(jiti@2.4.2))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.1(jiti@2.4.2))
       '@eslint-community/regexpp': 4.12.2
       eslint: 9.39.1(jiti@2.4.2)
       eslint-compat-utils: 0.5.1(eslint@9.39.1(jiti@2.4.2))
@@ -4523,7 +4490,7 @@ snapshots:
 
   eslint-plugin-n@17.16.2(eslint@9.39.1(jiti@2.4.2)):
     dependencies:
-      '@eslint-community/eslint-utils': 4.9.0(eslint@9.39.1(jiti@2.4.2))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.1(jiti@2.4.2))
       enhanced-resolve: 5.27.1
       eslint: 9.39.1(jiti@2.4.2)
       eslint-plugin-es-x: 7.8.0(eslint@9.39.1(jiti@2.4.2))
@@ -4548,7 +4515,7 @@ snapshots:
 
   eslint-plugin-vue@10.6.0(@typescript-eslint/parser@8.59.2(eslint@9.39.1(jiti@2.4.2))(typescript@5.5.4))(eslint@9.39.1(jiti@2.4.2))(vue-eslint-parser@10.2.0(eslint@9.39.1(jiti@2.4.2))):
     dependencies:
-      '@eslint-community/eslint-utils': 4.9.0(eslint@9.39.1(jiti@2.4.2))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.1(jiti@2.4.2))
       eslint: 9.39.1(jiti@2.4.2)
       natural-compare: 1.4.0
       nth-check: 2.1.1
@@ -4572,7 +4539,7 @@ snapshots:
 
   eslint@9.39.1(jiti@2.4.2):
     dependencies:
-      '@eslint-community/eslint-utils': 4.9.0(eslint@9.39.1(jiti@2.4.2))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.1(jiti@2.4.2))
       '@eslint-community/regexpp': 4.12.2
       '@eslint/config-array': 0.21.1
       '@eslint/config-helpers': 0.4.2
@@ -4808,7 +4775,7 @@ snapshots:
     dependencies:
       foreground-child: 3.3.1
       jackspeak: 4.1.1
-      minimatch: 10.1.1
+      minimatch: 10.2.6
       minipass: 7.1.2
       package-json-from-dist: 1.0.1
       path-scurry: 2.0.1
@@ -5021,8 +4988,6 @@ snapshots:
 
   jiti@2.4.2: {}
 
-  jiti@2.6.1: {}
-
   jiti@2.7.0: {}
 
   joycon@3.1.1: {}
@@ -5062,7 +5027,7 @@ snapshots:
       '@types/node': 24.10.2
       fast-glob: 3.3.3
       formatly: 0.3.0
-      jiti: 2.6.1
+      jiti: 2.7.0
       js-yaml: 4.1.1
       minimist: 1.2.8
       oxc-resolver: 11.15.0
@@ -5478,10 +5443,6 @@ snapshots:
   mime-types@3.0.2:
     dependencies:
       mime-db: 1.54.0
-
-  minimatch@10.1.1:
-    dependencies:
-      '@isaacs/brace-expansion': 5.0.0
 
   minimatch@10.2.6:
     dependencies:
